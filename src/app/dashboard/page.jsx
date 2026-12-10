@@ -135,13 +135,13 @@ export default function BanglaTuitionDashboard() {
     setSyllabus([
       ...syllabus,
 
-       { id: Date.now(),
+      {   id: Date.now(),
         paper: newTopic.paper,
         topic: newTopic.topic.trim(),
         completed: false,
       },
     ]);
-    setNewTopic({ paper: 'দ্বিতীয়-পত্র (শিলেবাস)', topic: '' });
+    setNewTopic({ paper: 'দ্বিতীয়-পত্র ()', topic: '' });
     setShowSyllabusForm(false);
   };
 
