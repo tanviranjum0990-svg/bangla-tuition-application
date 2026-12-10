@@ -8,7 +8,7 @@ export default function Home() {
       <nav className="flex justify-between items-center px-8 md:px-20 py-5 shadow-sm">
         <div>
           <h1 className="text-2xl font-bold text-green-800">
-            বাংলা অন্বেষণ
+          অন্বেষণ হোক ব্যকরণের আলোকে
           </h1>
           <p className="text-sm text-gray-500">
             প্রাইভেট কোচিং সেন্টার
@@ -69,9 +69,9 @@ export default function Home() {
 
           <div>
             <img
-              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000"
+              src="/image1.jpg"
               alt="Students in classroom"
-              className="w-full h-[350px] md:h-[450px] object-cover rounded-2xl shadow-xl"
+              className="w-full h-[320px] md:h-[550px] object-contain rounded-2xl shadow-xl"
             />
           </div>
 
