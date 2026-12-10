@@ -38,9 +38,9 @@ export default function Navbar() {
       {isMenuOpen && (
         <div className="flex flex-col gap-4 mt-4 md:hidden">
           <Link href="/">Home</Link>
-          <Link href="/login">Features</Link>
-          <Link href="/register">Pricing</Link>
-             <Link href="/dashboard">Pricing</Link>
+          <Link href="/login">Sign-up</Link>
+          <Link href="/register">Logging</Link>
+             <Link href="/dashboard">Dashboard</Link>
         </div>
       )}
 

@@ -7,6 +7,7 @@ const nextConfig = {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
+     
       },
     },
   },
