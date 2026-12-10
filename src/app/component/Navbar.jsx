@@ -26,7 +26,7 @@ export default function Navbar() {
 
         {/* Mobile Toggle */}
         <Button
-          className="md:hidden"
+          className="md:hidden bg-green-700"
           onPress={() => setIsMenuOpen(!isMenuOpen)}
         >
           {isMenuOpen ? "Close" : "Menu"}
